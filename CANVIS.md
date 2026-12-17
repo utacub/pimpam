@@ -1,3 +1,36 @@
+# Pim Pam 0.79 · Escombratge auditiu: tic i veu a cada opció
+
+Base: 0.78.1 (c996981). Respon a en Marc (17 de desembre de 2026, 18:15): «implementa-ho a Pim Pam i publica-ho», segons el pla «Escombratge auditiu a Pim Pam: evidència, anàlisi i pla» i les locucions generades el mateix dia.
+
+## Què canvia
+
+- **Tic a cada salt del focus** (ajust nou, actiu per defecte): cada vegada que el focus d’encercament passa a una altra opció sona un tic suau de rellotge. Es pot triar **Tic 1** (per defecte), **Tic 2**, **Tic 3**, **Tic 4** o **Cap**, i el **volum del tic** (50 % per defecte). En canviar-lo a la configuració, se sent. Són els candidats 3, 7, 9 i 10 de les propostes, renumerats (`dist/sons/tic/`). Sona a totes les activitats d’encercament, amb un o dos commutadors, també sense la veu.
+- **Escombratge auditiu amb veu gravada.** L’ajust que abans era «Locució de les opcions» ara es diu «Escombratge auditiu: una veu diu cada opció» (desactivat per defecte). Quan el focus arriba a una opció, primer sona el tic i després una veu diu el nom de l’opció, sense article. El temps de l’opció compta quan la veu acaba i ha passat l’«Espera després de la locució», com abans. Una pulsació mentre parla tria l’opció que s’està dient. Un nou salt talla la veu anterior amb una fosa de 80 ms.
+- **1.374 locucions** (`dist/veus/<idioma>/<activitat>/<id>.mp3`). Hi ha 229 locucions per idioma en català, castellà, basc, gallec, francès i anglès, generades amb ElevenLabs eleven_v4, una per paraula, amb una veu masculina per idioma (Marc, Jaime, Javier Rojas, Ignacio, Julian i Jacob L.). S’ha retallat el silenci, s’ha igualat la sonoritat a −18 LUFS i són MP3 mono de 64 kbps (14 MB en total). Cobreixen les 12 activitats d’idoneïtat alta: On anem?, El vestidor fantàstic, El taller de vehicles, Detectius de sons, D’on ve aquest so?, La cassola de Glupòcrates, La fàbrica dels disbarats, Pinta el món, Estiu a la masia, Munta el teu robot, Tria el teu conte i Escolta i tria. També cobreixen les dues ordres comunes: «Comencem?» quan cal prémer per començar i «Torna a escoltar.» a les activitats amb pista. La veu és la de l’idioma de l’aplicació.
+- **Veu.** Es pot triar «Veu gravada (si l’opció en té)», que és el valor per defecte, o «Sempre la veu del navegador». Les opcions sense gravació (les altres activitats d’encercament i les activitats personalitzades) continuen amb la veu del navegador, com fins ara.
+- **Mira i Juga 2.** `pont.js` dona el nom estable de cada opció (`l-rodes`, `palanca`, `zebra`…). A Munta el teu robot, Tria el teu conte i Escolta i tria el focus fa sonar el tic i la veu, i amb la veu activada el temps d’encercament espera que acabi.
+- **Idiomes.** Hi ha 14 textos nous de la configuració (u2205–u2218) en els sis idiomes.
+
+## Proves
+
+- Suite completa: 484 de 484. Hi ha `tests/locucions.test.mjs` nou, que comprova:
+  - que els sis idiomes tenen els mateixos 229 fitxers;
+  - que totes les opcions que surten jugant les nou activitats de tauler, amb tots els racons, passos i nombres d’opcions, tenen la seva locució;
+  - que les peces i solapes de Mira i Juga 2 també la tenen;
+  - que els quatre tics existeixen.
+- Navegador (Chromium, SwiftShader, `tools/veus-app.mjs`):
+  - On anem?, Detectius de sons, Munta el teu robot, Escolta i tria, El taller de vehicles, El vestidor fantàstic i Pinta el món, en català, castellà i basc.
+  - A totes s’han demanat el tic i les veus de les opcions que tenien el focus, i el so s’ha iniciat.
+  - Cap error.
+- No s’ha escoltat el resultat ni s’ha provat en una GPU real, en pantalla tàctil ni a Safari. Les veus en basc i gallec no les ha revisat cap persona nativa.
+- No implementat encara del pla:
+  - pregunta en començar el torn;
+  - confirmació amb el nom;
+  - avís amb veu després d’una volta;
+  - posició estèreo;
+  - volum propi de la veu i atenuació de la música;
+  - veu al menú principal.
+
 # Pim Pam 0.78.1 · Sense l’opció de mida a les activitats de Mira i Juga 2
 
 Base: 0.78 (5ea7884). Respon a en Marc (21 de novembre de 2026, 17:37): en l’encercament no té sentit parlar de mides; cal treure l’opció i deixar-ho tot com la mida «petita» de Mira i Juga 2, la que té més elements per triar.

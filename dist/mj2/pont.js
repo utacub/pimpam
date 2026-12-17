@@ -27,7 +27,9 @@
       return new Proxy(ac,{get(t,k){if(k==='destination')return bus;const v=t[k];return typeof v==='function'?v.bind(t):v}})}}
   /* identitat estable de cada objectiu (perquè Pim Pam vegi quan canvien les opcions) */
   const ids=new WeakMap();let nid=1;const idOf=o=>{if(typeof o==='string')return o;let v=ids.get(o);if(!v){v='t'+(nid++);ids.set(o,v)}return v};
-  const box=(o,x,y,w,h,shape)=>({o,id:idOf(o),x:OX+(x-w/2)*SC,y:OY+(y-h/2)*SC,w:w*SC,h:h*SC,shape:shape||'rect'});
+  /* cue: el nom estable de l'opció per a la veu de l'escombratge auditiu de Pim Pam (0.79): «l-rodes», «palanca», «zebra»… */
+  const cueOf=o=>o==='lev'?'palanca':o&&o.t&&o.n?o.t+'-'+o.n:o&&typeof o.c==='string'?o.c:null;
+  const box=(o,x,y,w,h,shape)=>({o,id:idOf(o),cue:cueOf(o),x:OX+(x-w/2)*SC,y:OY+(y-h/2)*SC,w:w*SC,h:h*SC,shape:shape||'rect'});
   /* els objectius que es poden triar ara, en coordenades de la pantalla (px CSS de l'iframe) */
   function raw(){if(!act||view!=='scene'||paused)return [];const M=MOD[act.sid];
     if(act.sid==='robots'){const st=M.st;if(!st||!M.ready)return [];

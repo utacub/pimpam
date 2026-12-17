@@ -2022,3 +2022,17 @@ u2201	The music of each Mira i Juga 2 scene. Sounds and voices play whenever the
 u2202	While the scene is moving there is nothing to choose; the frame comes back when the scene asks.
 u2203	Choose an option.
 u2204	Watch the scene.
+u2205	Auditory scanning
+u2206	Tick at every focus jump
+u2207	A soft clock tick sounds every time the focus jumps to another option, also without the voice. When you change it, you hear it.
+u2208	Tick volume ·
+u2209	Auditory scanning: a voice says each option
+u2210	When the focus reaches an option, a voice says its name, without an article. The time of each option counts after the voice: it is the time to respond after hearing it. The best-suited scanning activities have recorded voices in all six languages; the others use the browser voice, if there is one.
+u2211	Voice
+u2212	Recorded voice (if the option has one)
+u2213	Always the browser voice
+u2214	Tick 1
+u2215	Tick 2
+u2216	Tick 3
+u2217	Tick 4
+u2218	None
