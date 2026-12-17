@@ -1,4 +1,4 @@
-// Escombratge auditiu (0.79): opens activities in the app with the voice on (dist/ served over http, SwiftShader), lets the focus run
+// Encercament auditiu (0.79): opens activities in the app with the voice on (dist/ served over http, SwiftShader), lets the focus run
 // a few options with one switch, and lists which voice files and ticks were requested and how many sounds were started.
 // Usage: node tools/veus-app.mjs [lang] [ids…]
 import {createRequire} from 'node:module';

@@ -1,4 +1,4 @@
-// Escombratge auditiu (0.79): every option of the twelve activities with recorded voices has its file in the six languages, and the
+// Encercament auditiu (0.79): every option of the twelve activities with recorded voices has its file in the six languages, and the
 // ticks exist.
 import test from 'node:test';
 import assert from 'node:assert/strict';

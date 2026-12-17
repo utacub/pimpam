@@ -1,6 +1,6 @@
-// Escombratge auditiu (0.79, Marc, 17 December 2026): a recorded voice says each option when the scanning focus reaches it, and a soft
+// Encercament auditiu (0.79, Marc, 17 December 2026): a recorded voice says each option when the scanning focus reaches it, and a soft
 // clock tick sounds at every jump of the focus. Only words, never sounds, as the cue of an option; no article («Piano», not «El piano»).
-// The voices are ElevenLabs eleven_v4, one male voice per language (dist/veus/<lang>/<activity>/<id>.mp3, 229 per language, -18 LUFS):
+// The voices are ElevenLabs eleven_v4, one male voice per language (Catalan: Jordi, from 0.79.1) (dist/veus/<lang>/<activity>/<id>.mp3, 229 per language, -18 LUFS):
 // they exist for the twelve activities of high suitability (EN04, EN06, EN07, EN11, EN21, EN23, EN24, EN25, EN26, EN27, EN28, EN31) and
 // for the two commands of every scanning activity («Comencem?» and «Torna a escoltar.»). Any other option keeps the voice of the browser.
 // The ticks are four of the ten candidates (propostes/tic_encercament 3, 7, 9 and 10), renumbered Tic 1 to Tic 4 (dist/sons/tic/).

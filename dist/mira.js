@@ -47,7 +47,7 @@ export function mjPause(p){if(!MJ)return;p=!!p;const P=mjPP();if(MJ.paused===p&&
 export function mjTick(game,s,lang){const P=mjPP();if(!P)return false;const c=mjCfg(s,lang),cs=JSON.stringify(c);if(cs!==MJ.cfgSig){MJ.cfgSig=cs;try{P.cfg(c);}catch{}}
  let t=[];try{t=P.targets()||[];}catch{t=[];}const sig=t.map(x=>x.id).join(',');MJ.targets=t;if(sig===MJ.sig)return false;MJ.sig=sig;return true;}
 export const mjCount=()=>MJ?.targets.length||0;
-// the target under the focus and the signature of the options of the moment (escombratge auditiu, 0.79)
+// the target under the focus and the signature of the options of the moment (encercament auditiu, 0.79)
 export const mjTarget=i=>MJ?.targets[i]||null;
 export const mjSig=()=>MJ?.sig||'';
 export function mjPick(i){const P=mjPP(),t=MJ?.targets[i];if(!P||!t)return false;let ok=false;try{ok=P.pick(t.id);}catch{}if(ok){MJ.picks++;MJ.targets=[];MJ.sig='';}return ok;}
