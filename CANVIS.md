@@ -1,3 +1,9 @@
+# Pim Pam 0.79.2 · Encercament auditiu: «Mar» amb accent català
+
+Base: 0.79.1 (d773f11). Respon a en Marc (18 de desembre de 2026, 11:56–11:59): el «Mar» de la veu d'en Jordi sonava «amb una fonètica anglesa estranya» (només aquesta paraula).
+
+- **«Mar»** (On anem? i Pinta el món): la veu llegeix una frase catalana sencera («Anem cap al mar, a la platja. Mar.») i se'n fa servir només la paraula final, retallada en el silenci. Així la veu ja parla en català quan diu la paraula. En Marc va donar per bones tres preses fetes així (3, 4 i 5); s'ha posat la 4. Té el mateix tractament que les altres locucions.
+
 # Pim Pam 0.79.1 · Encercament auditiu: veu catalana nova i «Mar»
 
 Base: 0.79 (7f4eb02). Respon a en Marc (17 de desembre de 2026, 23:29): «En català no es diu escombratge, es diu encercament»; canviar totes les locucions catalanes a la veu «Jordi – Patient Barcelona Narrator»; a On anem?, «Mar» semblava «Moll».
